@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/HariPrasath-13/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/HariPrasath-13/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/HariPrasath-13/leetcode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HariPrasath-13/leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0860-lemonade-change](https://github.com/HariPrasath-13/leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/HariPrasath-13/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -31,6 +32,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/HariPrasath-13/leetcode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/HariPrasath-13/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
