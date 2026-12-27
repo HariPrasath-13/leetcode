@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/HariPrasath-13/leetcode/tree/main/0001-two-sum/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/HariPrasath-13/leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HariPrasath-13/leetcode/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [0860-lemonade-change](https://github.com/HariPrasath-13/leetcode/tree/main/0860-lemonade-change/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/HariPrasath-13/leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/HariPrasath-13/leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 ## Hash Table
@@ -51,4 +52,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/HariPrasath-13/leetcode/tree/main/0070-climbing-stairs/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0860-lemonade-change](https://github.com/HariPrasath-13/leetcode/tree/main/0860-lemonade-change/) | Easy |
 <!---LeetCode Topics End-->
