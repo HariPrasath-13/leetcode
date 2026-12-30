@@ -72,6 +72,7 @@
 | ------- | ------- |
 | [0008-string-to-integer-atoi](https://github.com/HariPrasath-13/leetcode/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0344-reverse-string](https://github.com/HariPrasath-13/leetcode/tree/main/0344-reverse-string/) | Easy |
+| [0709-to-lower-case](https://github.com/HariPrasath-13/leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/HariPrasath-13/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/HariPrasath-13/leetcode/tree/main/1880-check-if-word-equals-summation-of-two-words/) | Easy |
 ## Two Pointers
