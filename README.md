@@ -71,4 +71,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0008-string-to-integer-atoi](https://github.com/HariPrasath-13/leetcode/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/HariPrasath-13/leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 <!---LeetCode Topics End-->
